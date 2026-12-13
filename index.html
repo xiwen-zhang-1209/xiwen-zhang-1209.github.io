@@ -63,14 +63,15 @@ nav a.l{font-size:14px;color:var(--mute)}nav a.l:hover{color:var(--ink);text-dec
 .sb .pz svg{width:9px;height:9px}
 .cl{list-style:none;margin:0;padding:0;font-size:14px}.cl li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:8px;padding:6px 0;border-top:1px solid var(--rule)}
 .cl span{color:var(--mute)}.cl a{overflow-wrap:anywhere}
-.id{display:flex;align-items:center;gap:clamp(18px,2.4vw,30px)}.pf{width:clamp(108px,11vw,148px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:0 10px 30px -12px rgba(30,20,60,.35);border:1px solid var(--rule);flex:none}
-@media(max-width:820px){.hero .w{grid-template-columns:1fr}.hero .card{max-width:400px}}
+.hero .w{grid-template-columns:200px minmax(0,1fr) 390px;gap:clamp(28px,3.6vw,52px)}.pf{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 14px 36px -14px rgba(30,20,60,.4);border:1px solid var(--rule);align-self:center}
+@media(max-width:1100px){.hero .w{grid-template-columns:160px minmax(0,1fr)}.hero .card{grid-column:1/-1;max-width:460px}}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.hero .card{max-width:400px}.pf{width:150px}}
 </style>
 <header class="hero" id="top"><canvas id="hbg" aria-hidden="true"></canvas><div class="ruler" aria-hidden="true"><i></i>100 µm</div><div class="w">
+  <img class="pf" src="photo.jpg" alt="Portrait of Xiwen Zhang" width="440" height="550">
   <div>
-    <div class="id"><img class="pf" src="photo.jpg" alt="Portrait of Xiwen Zhang" width="440" height="550"><div>
     <h1>Xiwen Zhang</h1>
-    <p class="cn">张曦文 · Jennifer</p></div></div>
+    <p class="cn">张曦文 · Jennifer</p>
     <p class="tg">Building interpretable and multiscale biomedical AI models that connect molecules, cells, tissues, and patients to understand disease and predict clinical outcomes.</p>
     <p class="loc">Nashville, TN · B.S. candidate in Integrative Biology and Computer Science, Vanderbilt University</p>
     <div class="cta"><a class="btn" href="#research">View research</a><a class="btn o" href="#contact">Get in touch</a></div>
